@@ -867,3 +867,7 @@ data;matchId;campionato;casa;ospite;minuto;punteggio;xg_casa;xg_ospite;totale_ov
 20261122;5881232;Bundesliga;Werder Bremen;Hamburger SV;45;0-0;0.96;0.41;2;1 Casa;
 20261126;1000024435;Primera A;Atlético Nacional;Independiente Medellín;45;1-1;1.04;0.41;0;1 Casa;
 20261126;6112357;Europa League;Beşiktaş;Hapoel Beer Sheva;45;0-0;1.51;0.61;3;1 Casa;
+20261128;5749767;Serie A;Torino;Lazio;45;0-2;0.37;0.38;-1;Pareggio;
+20261128;5105059;Eliteserien;Rosenborg;Molde;45;1-1;1.42;0.17;0;1 Casa;
+20261128;5804309;Super League;FC Vaduz;FC Zürich;45;2-1;1.12;0.59;-1;1 Casa;
+20261128;5804304;Super League;Grasshopper;Basel;45;0-0;0.21;1.5;2;2 Ospite;

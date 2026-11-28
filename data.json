@@ -1,5 +1,138 @@
 {
  "date": "20261128",
- "matches": {},
- "aggiornato": "28/11/2026 02:59"
+ "matches": {
+  "5749767@45": {
+   "id": 5749767,
+   "campionato": "Serie A",
+   "casa": "Torino",
+   "ospite": "Lazio",
+   "minuto": 45,
+   "punteggio_live": "0-2",
+   "xg": [
+    0.37,
+    0.38
+   ],
+   "fattore": 1.5,
+   "proj": [
+    0.55,
+    0.57
+   ],
+   "punteggio": [
+    0,
+    0
+   ],
+   "xsxg": [
+    0.55,
+    -1.43
+   ],
+   "overdue": [
+    0,
+    0
+   ],
+   "totale": -1,
+   "esito": "Pareggio",
+   "finale": null,
+   "scansione": "28/11/2026 18:50"
+  },
+  "5105059@45": {
+   "id": 5105059,
+   "campionato": "Eliteserien",
+   "casa": "Rosenborg",
+   "ospite": "Molde",
+   "minuto": 45,
+   "punteggio_live": "1-1",
+   "xg": [
+    1.42,
+    0.17
+   ],
+   "fattore": 1.5,
+   "proj": [
+    2.13,
+    0.26
+   ],
+   "punteggio": [
+    2,
+    0
+   ],
+   "xsxg": [
+    1.13,
+    -0.74
+   ],
+   "overdue": [
+    1,
+    0
+   ],
+   "totale": 0,
+   "esito": "1 Casa",
+   "finale": null,
+   "scansione": "28/11/2026 18:50"
+  },
+  "5804309@45": {
+   "id": 5804309,
+   "campionato": "Super League",
+   "casa": "FC Vaduz",
+   "ospite": "FC Zürich",
+   "minuto": 45,
+   "punteggio_live": "2-1",
+   "xg": [
+    1.12,
+    0.59
+   ],
+   "fattore": 1.5,
+   "proj": [
+    1.68,
+    0.89
+   ],
+   "punteggio": [
+    1,
+    0
+   ],
+   "xsxg": [
+    -0.32,
+    -0.11
+   ],
+   "overdue": [
+    0,
+    0
+   ],
+   "totale": -1,
+   "esito": "1 Casa",
+   "finale": null,
+   "scansione": "28/11/2026 18:50"
+  },
+  "5804304@45": {
+   "id": 5804304,
+   "campionato": "Super League",
+   "casa": "Grasshopper",
+   "ospite": "Basel",
+   "minuto": 45,
+   "punteggio_live": "0-0",
+   "xg": [
+    0.21,
+    1.5
+   ],
+   "fattore": 1.5,
+   "proj": [
+    0.32,
+    2.25
+   ],
+   "punteggio": [
+    0,
+    2
+   ],
+   "xsxg": [
+    0.32,
+    2.25
+   ],
+   "overdue": [
+    0,
+    2
+   ],
+   "totale": 2,
+   "esito": "2 Ospite",
+   "finale": null,
+   "scansione": "28/11/2026 18:50"
+  }
+ },
+ "aggiornato": "28/11/2026 18:51"
 }
