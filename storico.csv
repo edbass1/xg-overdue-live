@@ -871,3 +871,5 @@ data;matchId;campionato;casa;ospite;minuto;punteggio;xg_casa;xg_ospite;totale_ov
 20261128;5105059;Eliteserien;Rosenborg;Molde;45;1-1;1.42;0.17;0;1 Casa;
 20261128;5804309;Super League;FC Vaduz;FC Zürich;45;2-1;1.12;0.59;-1;1 Casa;
 20261128;5804304;Super League;Grasshopper;Basel;45;0-0;0.21;1.5;2;2 Ospite;
+20261129;5868142;LaLiga;Celta Vigo;Villarreal;45;1-1;0.26;0.82;-1;2 Ospite;
+20261129;5868560;LaLiga2;Cádiz;Córdoba;45;1-1;1.09;0.55;0;1 Casa;
