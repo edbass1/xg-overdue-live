@@ -1,72 +1,72 @@
 {
- "date": "20261129",
+ "date": "20261130",
  "matches": {
-  "5868142@45": {
-   "id": 5868142,
-   "campionato": "LaLiga",
-   "casa": "Celta Vigo",
-   "ospite": "Villarreal",
+  "1000024766@45": {
+   "id": 1000024766,
+   "campionato": "Liga Profesional - Clausura - Quarter-finals",
+   "casa": "Boca Juniors",
+   "ospite": "Gimnasia LP",
    "minuto": 45,
-   "punteggio_live": "1-1",
+   "punteggio_live": "0-0",
    "xg": [
-    0.26,
-    0.82
+    0.64,
+    0.23
    ],
    "fattore": 1.5,
    "proj": [
-    0.39,
-    1.23
+    0.96,
+    0.35
    ],
    "punteggio": [
     0,
-    1
+    0
    ],
    "xsxg": [
-    -0.61,
-    0.23
+    0.96,
+    0.35
    ],
    "overdue": [
     0,
     0
    ],
-   "totale": -1,
-   "esito": "2 Ospite",
+   "totale": 1,
+   "esito": "1 Casa",
    "finale": null,
-   "scansione": "29/11/2026 19:21"
+   "scansione": "30/11/2026 01:32"
   },
-  "5868560@45": {
-   "id": 5868560,
-   "campionato": "LaLiga2",
-   "casa": "Cádiz",
-   "ospite": "Córdoba",
+  "1000024575@45": {
+   "id": 1000024575,
+   "campionato": "Primera A",
+   "casa": "Independiente Medellín",
+   "ospite": "Once Caldas",
    "minuto": 45,
-   "punteggio_live": "1-1",
+   "punteggio_live": "0-0",
    "xg": [
-    1.09,
-    0.55
+    0.12,
+    0.39
    ],
    "fattore": 1.5,
    "proj": [
-    1.64,
-    0.83
+    0.18,
+    0.58
    ],
    "punteggio": [
-    1,
+    0,
     0
    ],
    "xsxg": [
-    0.64,
-    -0.17
+    0.18,
+    0.58
    ],
    "overdue": [
     0,
     0
    ],
    "totale": 0,
-   "esito": "1 Casa",
+   "esito": "2 Ospite",
    "finale": null,
-   "scansione": "29/11/2026 19:21"
+   "scansione": "30/11/2026 01:32"
   }
  },
- "aggiornato": "29/11/2026 19:21"
+ "aggiornato": "30/11/2026 01:32"
 }
